@@ -37,6 +37,8 @@ See [Modules](modules.md) for more commands, module naming, and batch-script use
   Intel MPI over InfiniBand.
 - [GROMACS](gromacs.md), [LAMMPS](lammps.md), and [CP2K](cp2k.md): installed versions,
   module names, and Slurm job examples.
+- [OpenFOAM (legacy)](openfoam-legacy.md): a frozen OpenFOAM-in-Box 20.09v2 source
+  snapshot for reproducing older cases and comparing results.
 - [Containers on the ACC cluster](containers.md): running and building Apptainer
   images in batch jobs, image storage, and troubleshooting.
 - For running weather simulations with WRF and preparing their input data with WPS on the ACC cluster, see the [WRF/WPS guide](wrf.md).
