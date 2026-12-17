@@ -39,4 +39,4 @@ Pulling and building use a lot of CPU and disk space, so run them where your clu
 
 ## Cluster-specific instructions
 
-- [ACC cluster](../acc-cluster/software/containers.md): job scripts, storage, cache, and troubleshooting.
+- [ACC cluster](../acc-cluster/software/containers.md): job scripts, storage, cache, troubleshooting, and package-level results for the E4S 25.11 CPU image.
